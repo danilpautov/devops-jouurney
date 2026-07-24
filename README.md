@@ -1,1 +1,1 @@
-# devops-jouurney
+# devops-journey
